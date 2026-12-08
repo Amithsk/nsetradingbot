@@ -1,9 +1,9 @@
 {
   "target_date": "2026-12-07",
-  "state": "downloaded",
+  "state": "committed",
   "downloaded": "PR071226.zip",
-  "downloaded_at": "2026-12-08T07:00:11.564721",
   "source": "git_commit_changes",
-  "note": "artifact downloaded locally; about to commit",
-  "ts": "2026-12-08T07:00:11.564909"
+  "commit_sha": "0f71bacdd228421135227ca0a5f559bc3f8b06b5",
+  "note": "artifact commit pushed",
+  "ts": "2026-12-08T07:00:22.863416"
 }
